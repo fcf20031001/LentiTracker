@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# Assets that must NOT be redistributed (licence-restricted, see NOTICE.md)
+# ---------------------------------------------------------------------------
+assets/flame2020/generic_model.pkl
+assets/flame2020/FLAME_masks.pkl
+assets/flame2020/l_eyelid.npy
+assets/flame2020/r_eyelid.npy
+third_party/
+
+# ---------------------------------------------------------------------------
+# Third-party code / weights that the user installs themselves
+# ---------------------------------------------------------------------------
+pylibs/
+torch_home/
+
+# ---------------------------------------------------------------------------
+# Research-data derivatives: frames and results of real subjects
+# (NeRSemble / INSTA / MyAvatar -- not redistributable)
+# ---------------------------------------------------------------------------
+demo/
+sample_017/
+
+# Training-run bookkeeping that carries absolute paths of the (private) data
+# disk and is useless without the dataset itself.
+ckpt/labels_index.json
+
+# ---------------------------------------------------------------------------
+# Run artefacts
+#
+# `out*` covers the output directories AND the rendered comparison stills,
+# which are frames of real subjects.
+# ---------------------------------------------------------------------------
+out*
+bench_out/
+_local/
+*.jsonl
+overlay.mp4
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

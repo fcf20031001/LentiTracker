@@ -1,0 +1,26 @@
+# Runtime requirements.  Python 3.10 is what we ship and test on.
+#
+# torch: install the CUDA build that matches your driver, e.g.
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+torchvision>=0.16
+
+# The backbone is created by name, so the exact timm version matters little --
+# but 1.0.26 is the version the checkpoints were trained with.
+timm==1.0.26
+
+# Teacher-side face detector: FAN (2DFAN4) landmarks with the SFD detector.
+# This is what produced the training crops, so it is the default detector.
+face-alignment==1.5.0
+
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=9.0
+
+# Only needed for the optional --detector mediapipe fallback.
+mediapipe>=0.10
+
+# Only needed for tools/ and code/ (training + evaluation).
+scipy>=1.10
+scikit-image>=0.21
+tqdm>=4.64
